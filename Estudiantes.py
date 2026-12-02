@@ -7,7 +7,7 @@ class Estudiante:
 
 
     def presentarse(self):
-        print("Hola, mi nimbre es", self.nombre)
+        print("Hola, mi nombre es", self.nombre)
         print("Tengo", self.edad, "años")
         print("Estudio", self.carrera)
 
